@@ -1,0 +1,136 @@
+{                                                   
+    "vcs": [                                          
+      {                                               
+        "id": "vc_001",                               
+        "name": "Sequoia Capital",                    
+        "focus_sectors": ["SaaS", "FinTech", "AI/ML", "Enterprise Software"],                             
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$500K - $50M",                 
+        "regions": ["US", "India", "Southeast Asia"], 
+        "portfolio": ["Stripe", "Airbnb", "DoorDash", "Zoom"],                                            
+        "investment_thesis": "We partner with founders who have bold ideas that others don't yet understand. Looking for large market opportunities with strong network effects.",                      
+        "contact": "pitch@sequoiacap.com"             
+      },                                              
+      {                                               
+        "id": "vc_002",                               
+        "name": "Andreessen Horowitz (a16z)",         
+        "focus_sectors": ["Crypto", "Web3", "AI/ML", "Consumer Tech", "Enterprise"],                     
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$1M - $100M",                  
+        "regions": ["US", "Global"],                  
+        "portfolio": ["Coinbase", "GitHub", "Slack", "Lyft"],                                            
+        "investment_thesis": "Software is eating the world. We back founders building category-defining companies with strong technical moats.",            
+        "contact": "pitch@a16z.com"                   
+      },                                              
+      {                                               
+        "id": "vc_003",                               
+        "name": "Y Combinator",                       
+        "focus_sectors": ["SaaS", "Developer Tools", "AI/ML", "Healthcare", "FinTech"],                  
+        "stage": ["Pre-Seed", "Seed"],                
+        "check_size": "$500K",                        
+        "regions": ["Global"],                        
+        "portfolio": ["Dropbox", "Airbnb", "Stripe", "Reddit"],                                          
+        "investment_thesis": "Make something people want. We fund early-stage startups and help them grow through our accelerator program.",             
+        "contact": "apply@ycombinator.com"            
+      },                                              
+      {                                               
+        "id": "vc_004",                               
+        "name": "Accel",                              
+        "focus_sectors": ["SaaS", "Consumer Tech", "FinTech", "Security"],                             
+        "stage": ["Seed", "Series A", "Series B"],    
+        "check_size": "$1M - $50M",                   
+        "regions": ["US", "Europe", "India"],         
+        "portfolio": ["Facebook", "Spotify", "Slack", "Dropbox"],                                         
+        "investment_thesis": "We partner with exceptional founders from the earliest stages. Focuson product-led growth and large market opportunities.",                                    
+        "contact": "pitch@accel.com"                  
+      },                                              
+      {                                               
+        "id": "vc_005",                               
+        "name": "Lightspeed Venture Partners",        
+        "focus_sectors": ["Enterprise", "Consumer", "HealthTech", "FinTech"],                           
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$1M - $100M",                  
+        "regions": ["US", "India", "Israel", "Europe"],                                          
+        "portfolio": ["Snap", "Affirm", "Nutanix", "AppDynamics"],                                     
+        "investment_thesis": "We invest in transformational companies across sectors. Looking for founders with deep domain expertise.",          
+        "contact": "pitch@lsvp.com"                   
+      },                                              
+      {                                               
+        "id": "vc_006",                               
+        "name": "Khosla Ventures",                    
+        "focus_sectors": ["AI/ML", "CleanTech", "HealthTech", "DeepTech"],                          
+        "stage": ["Seed", "Series A", "Series B"],    
+        "check_size": "$500K - $50M",                 
+        "regions": ["US"],                            
+        "portfolio": ["OpenAI", "DoorDash", "Square", "Impossible Foods"],                                
+        "investment_thesis": "We fund audacious ideas that can have massive impact. Willing to take contrarian bets on breakthrough technologies.",     
+        "contact": "pitch@khoslaventures.com"         
+      },                                              
+      {                                               
+        "id": "vc_007",                               
+        "name": "First Round Capital",                
+        "focus_sectors": ["SaaS", "Consumer", "Developer Tools", "MarketTech"],                   
+        "stage": ["Pre-Seed", "Seed"],                
+        "check_size": "$500K - $3M",                  
+        "regions": ["US"],                            
+        "portfolio": ["Uber", "Square", "Notion", "Roblox"],                                          
+        "investment_thesis": "We're often the first check in. Focus on helping founders with company building, recruiting, and go-to-market.",           
+        "contact": "pitch@firstround.com"             
+      },                                              
+      {                                               
+        "id": "vc_008",                               
+        "name": "Bessemer Venture Partners",          
+        "focus_sectors": ["Cloud", "SaaS", "Healthcare", "Consumer"],                          
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$1M - $75M",                   
+        "regions": ["US", "Israel", "India"],         
+        "portfolio": ["Shopify", "Twilio", "LinkedIn", "Yelp"],                                           
+        "investment_thesis": "Investing in cloud computing and vertical SaaS. We value capital efficiency and sustainable growth.",                
+        "contact": "pitch@bvp.com"                    
+      },                                              
+      {                                               
+        "id": "vc_009",                               
+        "name": "GV (Google Ventures)",               
+        "focus_sectors": ["AI/ML", "Life Sciences", "Enterprise", "Consumer"],                          
+        "stage": ["Seed", "Series A", "Series B"],    
+        "check_size": "$1M - $50M",                   
+        "regions": ["US", "Europe"],                  
+        "portfolio": ["Uber", "Slack", "Stripe", "Nest"],                                            
+        "investment_thesis": "We bring Google's resources to startups. Focus on ambitious founders solving hard technical problems.",                  
+        "contact": "pitch@gv.com"                     
+      },                                              
+      {                                               
+        "id": "vc_010",                               
+        "name": "Index Ventures",                     
+        "focus_sectors": ["FinTech", "Gaming", "SaaS", "Marketplaces"],                                   
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$1M - $100M",                  
+        "regions": ["US", "Europe"],                  
+        "portfolio": ["Robinhood", "Figma", "Discord", "Deliveroo"],                                      
+        "investment_thesis": "We back entrepreneurs transforming industries. Strong focus on product-market fit and team quality.",              
+        "contact": "pitch@indexventures.com"          
+      },                                              
+      {                                               
+        "id": "vc_011",                               
+        "name": "Tiger Global",                       
+        "focus_sectors": ["FinTech", "EdTech", "E-commerce", "SaaS"],                              
+        "stage": ["Series A", "Series B", "Growth"],  
+        "check_size": "$10M - $200M",                 
+        "regions": ["Global"],                        
+        "portfolio": ["Stripe", "Flipkart", "ByteDance", "Instacart"],                          
+        "investment_thesis": "We move fast and invest globally. Looking for category leaders with proven traction and rapid growth.",                        
+        "contact": "pitch@tigerglobal.com"            
+      },                                              
+      {                                               
+        "id": "vc_012",                               
+        "name": "Founders Fund",                      
+        "focus_sectors": ["DeepTech", "AI/ML", "Space", "BioTech", "Web3"],                        
+        "stage": ["Seed", "Series A", "Series B", "Growth"],                                          
+        "check_size": "$500K - $100M",                
+        "regions": ["US"],                            
+        "portfolio": ["SpaceX", "Palantir", "Stripe", "Airbnb"],                                          
+        "investment_thesis": "We wanted flying cars, instead we got 140 characters. We fund companies building the future.",                              
+        "contact": "pitch@foundersfund.com"           
+      }                                               
+    ]                                                 
+  }
